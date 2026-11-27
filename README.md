@@ -1,3 +1,26 @@
+## Dinsdag 17 november | Practicum Light & Dark
+
+Vandaag ben ik extra naar school gegaan om de les over light en dark mode te volgen.
+
+### Oefening 1: Light & Dark
+
+Ik heb geoefend met custom properties en de light-dark() functie in CSS. Hiermee kon ik de kleuren van de website veranderen tussen een licht en donker thema.
+
+### Oefening 2: Twee thema's
+
+Bij deze oefening heb ik verder geoefend met het maken van een licht en donker thema voor een website.
+
+<img src="readme-images/Donker.png" alt="donkere versie site" width="400">
+<img src="readme-images/licht.png" alt="donkere versie site" width="400">
+
+### Oefening 3: Responsive afbeeldingen
+
+Ik heb geleerd hoe je met het picture-element verschillende afbeeldingen kunt laten zien, afhankelijk van het thema en de grootte van het scherm.
+
+### Wat neem ik mee?
+
+Voor mijn eigen digital garden wil ik ook gebruikmaken van light en dark mode. Daarnaast vind ik custom properties handig, omdat ik hiermee makkelijk kleuren op meerdere plekken tegelijk kan aanpassen.
+
 ## Maandag 16 november | Sprintplanning & Check-out
 
 ### Sprintplanning
