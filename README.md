@@ -1,3 +1,43 @@
+## Woensdag 18 november | Crazy 8 & Check-out
+
+### Crazy 8
+
+### Wat zijn de beste ideeën en waarom? En waarom de andere minder?
+
+Ik vind schets 1 en 4 het beste passen bij mijn concept. Bij schets 1 wil ik met verschillende tabbladen werken, zodat mijn Garden echt op een persoonlijk archief lijkt. Bij schets 4 wil ik mijn favoriete recepten op een interactieve manier laten zien. De andere schetsen vind ik ook interessant, maar ik weet nog niet precies hoe ik deze wil verwerken. Schets 8 laat ik voor nu achterwege, omdat ik het openen van mijn Garden liever met een animatie wil doen.
+
+### Zijn de uitgangspunten terug te zien in de schetsen? Hoe is dat zichtbaar?
+
+Mijn sfeerwoorden komen terug in verschillende schetsen. Het nostalgische zie je bijvoorbeeld terug in de polaroids, camera en vinylplaten. Het gelaagde en geordend chaotische zie je terug in de overlappende foto's en archiefmappen. Het speelse wil ik vooral terug laten komen in de interactieve elementen.
+
+### Is het idee online te vertalen? Hoe zouden vorm, kleur en typografie in een schermontwerp kunnen worden getoond?
+
+Ik wil werken met warme kleuren, zoals donkerrood, bruin en crème. Daarnaast wil ik verschillende texturen en materialen gebruiken, zoals papier, dantel en patronen van Turkse tapijten. Qua typografie wil ik verschillende lettertypes combineren, bijvoorbeeld handgeschreven letters met een wat klassieker lettertype.
+
+### Is het idee expressief? Zit er genoeg uitdaging in? Ga je hiermee nieuwe CSS-technieken leren?
+
+Ik denk dat er genoeg uitdaging in mijn ontwerp zit, vooral door de verschillende lagen en interactieve elementen. Ik wil leren hoe ik afbeeldingen naar voren kan laten komen wanneer je eroverheen hovert. Ook wil ik experimenteren met animaties, transities en het overlappen van elementen.
+
+### Is het idee leuk en verrassend? Heb je zin om dit ontwerp te maken?
+
+Ik heb zin om dit ontwerp te maken omdat ik veel van mijn eigen interesses, persoonlijkheid en cultuur erin kwijt kan. Het lijkt me vooral leuk om een website te maken waarbij bezoekers zelf dingen kunnen ontdekken en niet meteen alles te zien krijgen.
+
+<img src="readme-images/crazy8.png" alt="donkere versie site" width="400">
+
+### Check-out
+
+### 1. Leg uit waar het Visual Research in 3 stappen naartoe werkt.
+
+Bij Visual Research begin je met het verzamelen van beelden die passen bij de sfeer van je onderwerp. Daarna zoek je naar beelden die jouw sfeerwoorden op een andere manier laten zien. Als laatste haal je hier visuele kenmerken en eigenschappen uit die je kunt gebruiken als uitgangspunten voor je eigen ontwerp.
+
+### 2. Vertel in 2 zinnen waar jouw Garden over gaat en met welke content je dat gaat doen.
+
+Mijn Digital Garden wordt een persoonlijk digitaal journal/archief waarin ik mijn interesses, herinneringen en cultuur verzamel. Dit wil ik laten zien door middel van foto's, tekeningen, teksten, verschillende texturen en interactieve elementen.
+
+### 3. Vertel kort welk idee van de Crazy 8 je het liefst zou willen uitvoeren of verder zou willen onderzoeken.
+
+Ik wil vooral schets 1 en 4 verder uitwerken. Schets 1 wil ik gebruiken als basis voor mijn Garden en bij schets 4 wil ik onderzoeken hoe ik mijn favoriete recepten op een speelse en interactieve manier kan laten zien. De andere ideeën wil ik misschien later verwerken.
+
 ## Dinsdag 17 november | Practicum Light & Dark
 
 Vandaag ben ik extra naar school gegaan om de les over light en dark mode te volgen.
