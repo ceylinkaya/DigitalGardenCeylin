@@ -1,6 +1,6 @@
-/**************************
-* MARK: Fonts
-**************************/
+/************************
+ * MARK: Fonts
+ ************************/
 
 @font-face {
   font-family: "Comic Relief";
@@ -9,22 +9,49 @@
   font-style: normal;
 }
 
-/**************************
-* MARK: Custom properties
-**************************/
+/************************
+ * MARK: Custom properties
+ ************************/
 
 html {
-  color-scheme: light dark;
+  color-scheme: light;
+
+  --color-red: #470f0a;
+  --color-cream: #ebdecb;
+  --color-brown: #592316;
+  --color-olive: #54452b;
+  --color-beige: #a38768;
+  --color-darkbrown: #301812;
+
+  --color-text: var(--color-darkbrown);
+  --color-background: var(--color-beige);
 }
 
-/**************************
-* MARK: Algemene Styling
-**************************/
+html:has(input[value="theme"]:checked) {
+  color-scheme: dark;
+
+  --color-text: var(--color-cream);
+  --color-background: var(--color-darkbrown);
+}
+
+/************************
+ * MARK: Algemene Styling
+ ************************/
 
 *,
 *::after,
 *::before {
   box-sizing: border-box;
+}
+
+.visually-hidden {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
 }
 
 img {
@@ -33,29 +60,264 @@ img {
 
 body {
   font-family: "Comic Relief", system-ui;
+
+  color: var(--color-text);
+  background-color: var(--color-background);
+
+  background-image: url("../images/hout-licht.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  min-height: 100vh;
+  margin: 0;
 }
 
-/**************************
-* MARK: Header
-**************************/
+html:has(input[value="theme"]:checked) body {
+  background-image: url("../images/hout-donker.png");
+}
 
+/************************
+ * MARK: Header
+ ************************/
+
+/* De track */
 header {
+  position: relative;
 }
 
-/**************************
-* MARK: Footer
-**************************/
+header > label {
+  position: absolute;
+  top: 1em;
+  right: 1em;
+}
+header input[value="theme"] {
+  appearance: none;
+  font: inherit;
 
-footer {
+  width: 5.2em;
+  height: 3em;
+  background-color: var(--color-red);
+  border-radius: 1.5em;
+
+  transition: 0.5s;
+  padding: 0.2em;
+  cursor: pointer;
 }
 
-/**************************
-* MARK: Main
-**************************/
+header input[value="theme"]:checked {
+  background-color: var(--color-darkbrown);
+}
 
+/* De thumb */
+
+header input[value="theme"]::after {
+  content: "☀";
+
+  display: grid;
+  place-items: center;
+
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: inherit;
+
+  background-color: var(--color-cream);
+  color: var(--color-red);
+
+  transition: 0.5s;
+  font-size: 2em;
+}
+
+header input[value="theme"]:checked::after {
+  content: "☾";
+  translate: 2.2rem;
+}
+
+/************************
+ * MARK: Main
+ ************************/
 main {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-rows: auto;
+  padding: 1em;
+  text-align: center;
+}
+main h1 {
+  font-family: "tangier", cursive;
+  font-weight: 700;
+  font-size: 3em;
 }
 
-/**************************
-* MARK: Section ...
-**************************/
+main h1 span {
+  font-family: "anzeigen-grotesk", sans-serif;
+  font-weight: 400;
+}
+@media (width > 50em) {
+  main h1 {
+    font-size: 10em;
+  }
+}
+main details {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+
+  background-color: var(--color-red);
+  color: var(--color-cream);
+  border-radius: 0 0.5em 0.5em 0.5em;
+  position: relative;
+  min-height: 5em;
+  margin-top: 3em;
+  text-align: left;
+}
+main details + details {
+  margin-top: -0.5em;
+}
+
+main summary {
+  align-self: start;
+  grid-column: 1;
+  grid-row: 1;
+  background-color: var(--color-red);
+  width: fit-content;
+  padding: 0.5em 1.5em;
+  border-radius: 0.8em 0.8em 0 0;
+  translate: 0 -100%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+main summary::after {
+  content: "";
+  width: 0.5em;
+  height: 0.5em;
+  border-right: 0.1em solid currentColor;
+  border-bottom: 0.1em solid currentColor;
+  rotate: 45deg;
+}
+main details[open] > summary::after {
+  rotate: 225deg;
+}
+main details:nth-of-type(2),
+main details:nth-of-type(2) summary {
+  background-color: var(--color-beige);
+  color: var(--color-darkbrown);
+}
+
+main details:nth-of-type(3),
+main details:nth-of-type(3) summary {
+  background-color: var(--color-olive);
+  color: var(--color-cream);
+}
+
+main details:nth-of-type(4),
+main details:nth-of-type(4) summary {
+  background-color: var(--color-brown);
+  color: var(--color-cream);
+}
+
+/* Positie van de tabbladen */
+
+main details:nth-of-type(2) > summary {
+  grid-column: 2;
+}
+
+main details:nth-of-type(3) > summary {
+  grid-column: 3;
+}
+
+main details:nth-of-type(4) > summary {
+  grid-column: 4;
+}
+main details:not([open]) > p {
+  display: none;
+}
+main details::details-content {
+  grid-column: 1 / -1;
+  grid-row: 2;
+}
+main details > p {
+  background-color: var(--color-cream);
+  color: var(--color-darkbrown);
+  margin: 0 1em 1em;
+  padding: 1em;
+  min-height: 10em;
+}
+
+/************************
+ * MARK: Formulier
+ ************************/
+
+form {
+  max-width: 30em;
+}
+
+form label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: baseline;
+}
+
+form input,
+form textarea {
+  font: inherit;
+  border: 1px solid var(--color-red);
+  background-color: var(--color-cream);
+  color: var(--color-darkbrown);
+}
+
+form fieldset {
+  border: none;
+  padding: 1em;
+  background: var(--color-cream);
+  color: var(--color-darkbrown);
+  margin-block-end: 1em;
+}
+
+form legend {
+  background: inherit;
+  width: 100%;
+  margin: 0 -1em;
+  padding: 0.5em 1em 0;
+  font-weight: bold;
+}
+
+form label {
+  display: grid;
+  gap: 0.25em;
+  margin-block-end: 1em;
+}
+form button {
+  background-color: var(--color-red);
+  color: var(--color-cream);
+  font: inherit;
+  padding: 0.5em 1em;
+  border: none;
+  cursor: pointer;
+}
+form input:focus,
+form textarea:focus,
+form button:focus {
+  outline: 0.2em solid deeppink;
+  outline-offset: 0.2em;
+}
+
+form input:hover,
+form textarea:hover,
+form button:hover {
+  background-color: var(--color-beige);
+  color: var(--color-darkbrown);
+}
+
+form textarea {
+  field-sizing: content;
+  min-height: 10lh;
+  padding: 1em;
+  caret-color: deeppink;
+}
+
+/************************
+ * MARK: Footer
+ ************************/
