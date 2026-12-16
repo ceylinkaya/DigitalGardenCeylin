@@ -81,7 +81,7 @@ html:has(input[value="theme"]:checked) body {
  * MARK: Header
  ************************/
 
-/* De track */
+/* "De track" -> Sanne */
 header {
   position: relative;
 }
@@ -109,7 +109,7 @@ header input[value="theme"]:checked {
   background-color: var(--color-darkbrown);
 }
 
-/* De thumb */
+/* "De thumb" -> Sanne */
 
 header input[value="theme"]::after {
   content: "☀";

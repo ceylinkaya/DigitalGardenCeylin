@@ -1,12 +1,11 @@
 ## Dinsdag 1 december | Practicum Formulieren
 
 Tijdens dit practicum heb ik geleerd uit welke elementen een formulier bestaat en hoe je deze kunt vormgeven met HTML en CSS. Hierbij heb ik onder andere gewerkt met labels, inputvelden, checkboxes, fieldsets en verschillende states, zoals hover en focus.
-
 Ik heb het formulier direct in mijn eigen Digital Garden toegevoegd en alvast een beetje aangepast aan mijn ontwerp.
 
-<img src="readme-images/form1.png" alt="code form" width="500">
-<img src="readme-images/form2.png" alt="code form" width="500">
-<img src="readme-images/form3.png" alt="final form" width="500">
+<img src="readme-images/form1.png" alt="code form" width="300">
+<img src="readme-images/form2.png" alt="code form" width="300">
+<img src="readme-images/form3.png" alt="final form" width="300">
 
 ## Woensdag 2 december | Wireflows & Dark Patterns
 
