@@ -1,3 +1,5 @@
+https://github.com/ceylinkaya/DigitalGardenCeylin/blob/5b184e4c53127864870362fdb2b252866cbd66fe/index.html#L33-L38
+
 ## Dinsdag 1 december | Practicum Formulieren
 
 Tijdens dit practicum heb ik geleerd uit welke elementen een formulier bestaat en hoe je deze kunt vormgeven met HTML en CSS. Hierbij heb ik onder andere gewerkt met labels, inputvelden, checkboxes, fieldsets en verschillende states, zoals hover en focus.
